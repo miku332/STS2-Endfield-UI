@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.0</Version>
+    <Product>STS2 Endfield UI</Product>
+    <Authors>Mistline</Authors>
+    <RootNamespace>SpireSelect</RootNamespace>
+    <PathMap Condition="'$(Configuration)' == 'Release'">$([MSBuild]::NormalizeDirectory('$(MSBuildProjectDirectory)', '..'))=/_/</PathMap>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <GameData>$(Sts2Dir)/data_sts2_windows_x86_64</GameData>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs;Ui/*.cs;Selection/*.cs;MainMenu/*.cs;Modes/*.cs;Settings/*.cs;TopBar/*.cs;Combat/*.cs;Cards/*.cs;Maps/*.cs;Events/*.cs;Shops/*.cs;RestSites/*.cs;Rewards/*.cs;Results/*.cs" />
+    <Reference Include="sts2;GodotSharp;0Harmony">
+      <HintPath>$(GameData)/%(Identity).dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <EmbeddedResource Include="../assets/ui/combat-banners.png" LogicalName="combat-banners.png" />
+    <EmbeddedResource Include="../assets/ui/spire.png" LogicalName="spire.png" />
+    <EmbeddedResource Include="../assets/ui/network-link.png" LogicalName="network-link.png" />
+    <EmbeddedResource Include="../assets/fonts/Saira.ttf" LogicalName="Saira.ttf" />
+  </ItemGroup>
+</Project>

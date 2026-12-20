@@ -1,0 +1,12 @@
+{
+  "id": "Endfield-UI",
+  "name": "STS2 Endfield UI",
+  "author": "Mistline",
+  "description": "杀戮尖塔2：终末地 UI｜明日方舟：终末地风格界面重构。支持深浅主题切换，保留原版美术、操作与玩法。",
+  "version": "1.0.0",
+  "min_game_version": "0.115.0",
+  "has_dll": true,
+  "has_pck": false,
+  "dependencies": [],
+  "affects_gameplay": false
+}

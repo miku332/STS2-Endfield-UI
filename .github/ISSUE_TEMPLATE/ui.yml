@@ -1,0 +1,33 @@
+name: 界面问题
+description: 报告界面错位、显示异常或操作问题
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: 游戏版本和模组版本
+      placeholder: 游戏 v0.115.0，模组 v1.0.0
+    validations:
+      required: true
+  - type: input
+    id: display
+    attributes:
+      label: 分辨率、语言与主题
+      placeholder: 1920×1080，简体中文，深色
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请说明模式、页面、输入设备和操作顺序。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 实际现象与预期效果
+      description: 可附截图或相关日志片段。请遮挡个人信息，不要上传完整存档。
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: 同时启用的其他模组

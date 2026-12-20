@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="#f4f4f2" viewBox="0 0 100 100" aria-hidden="true">
+        <path id="blade" d="M9 6 26 12 72 61 61 72 12 26Z M52 77 77 52 83 58 74 68 86 80 90 79 95 84 84 95 79 90 80 86 68 74 58 83Z"/>
+        <use href="#blade" transform="translate(100 0) scale(-1 1)" stroke="#161616" stroke-width="5" paint-order="stroke"/>
+        <path fill="#fffa00" d="M45 8H55L52 28H48Z M6 46 26 49V53L6 56Z M94 46 74 49V53L94 56Z"/>
+      </svg>
